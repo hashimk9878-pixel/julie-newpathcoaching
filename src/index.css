@@ -1,0 +1,4 @@
+/* Tailwind is set up with the brand colours (see tailwind.config.ts). The site's own styles live in src/styles/. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

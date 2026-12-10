@@ -1,0 +1,156 @@
+/* A New Path — brand design system. Signature Teal stays the brand; Deep Ocean, Muted Terracotta, Soft Honey, Warm Sand, Soft Ivory and Charcoal Teal round it out. */
+:root{
+--color-primary:#3B9AA0;--color-primary-dark:#235B60;--color-accent:#D68C72;--color-accent-secondary:#E9C985;
+--color-bg-primary:#F8F5EF;--color-bg-secondary:#E7DED2;--color-text-primary:#263D3E;--color-text-inverse:#F8F5EF;
+/* derived roles, each a shade of a palette colour, kept for WCAG AA:
+   text-strong = Charcoal Teal deepened for small text on Teal (4.56:1) and labels on Terracotta (5.67:1);
+   text-muted = secondary text (6.00:1 on Ivory, 4.90:1 on Sand); rule = hairlines; field = input borders (3:1+) */
+--color-text-strong:#16292A;--color-text-muted:#4F6162;--color-rule:#DDD3C5;--color-rule-strong:#CBBEAC;--color-field:#6F8182;
+--serif:'Cormorant Garamond',Garamond,Georgia,serif;--sans:'Nunito Sans','Segoe UI',system-ui,sans-serif}
+body{margin:0;background:var(--color-bg-primary);color:var(--color-text-primary);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{margin:0}
+a{color:var(--color-text-primary);text-decoration-thickness:1px;text-underline-offset:6px}
+a:hover{color:var(--color-primary-dark);text-decoration-thickness:2px}
+img{max-width:100%}
+:is(a,button,input,textarea,select):focus-visible{outline:2px solid var(--color-text-primary);outline-offset:4px;border-radius:4px}
+
+/* fields: Teal (np-dark), Warm Sand (np-sand), Deep Ocean (np-ocean). Display type is Ivory on Teal and Ocean; small text on Teal is deepened Charcoal Teal */
+.np-dark{background:var(--color-primary);color:var(--color-text-strong)}
+.np-sand{background:var(--color-bg-secondary);color:var(--color-text-primary)}
+.np-ocean{background:var(--color-primary-dark);color:var(--color-text-inverse)}
+.np-dark a{color:var(--color-text-strong)}
+.np-dark a:hover{color:var(--color-text-strong)}
+.np-ocean a,.np-ocean a:hover{color:var(--color-text-inverse)}
+.np-ocean :focus-visible{outline-color:var(--color-text-inverse)}
+:is(.np-hero-t,.np-h2,.np-h3,.np-h4){color:var(--color-primary-dark)}
+.np-dark :is(.np-hero-t,.np-h2,.np-h3,.np-h4,.np-lead,.np-num),.np-ocean :is(.np-hero-t,.np-h2,.np-h3,.np-h4,.np-lead,.np-num){color:var(--color-text-inverse)}
+.np-dark a.np-h4:hover{color:var(--color-text-inverse)}
+.np-dark .np-card :is(.np-h2,.np-h3,.np-h4,.np-num),.np-ocean .np-card :is(.np-h2,.np-h3,.np-h4,.np-num){color:var(--color-primary-dark)}
+.np-dark .np-card,.np-ocean .np-card{color:var(--color-text-primary)}
+
+/* layout */
+.np-wrap{width:100%;max-width:1280px;margin:0 auto;padding-left:48px;padding-right:48px;box-sizing:border-box}
+.np-sec{padding-top:128px;padding-bottom:128px}
+.np-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(var(--min,300px),100%),1fr));gap:var(--gap,48px)}
+
+/* type */
+.np-hero-t{font-family:var(--serif);font-weight:500;font-size:clamp(44px,5vw,74px);line-height:1.04;letter-spacing:-.012em;text-wrap:balance}
+.np-h2{font-family:var(--serif);font-weight:500;font-size:clamp(36px,4.2vw,60px);line-height:1.06;letter-spacing:-.01em;text-wrap:balance}
+.np-h3{font-family:var(--serif);font-weight:500;font-size:clamp(28px,2.8vw,40px);line-height:1.12;text-wrap:balance}
+.np-h4{font-family:var(--serif);font-weight:600;font-size:26px;line-height:1.2}
+.np-lead{font-family:var(--serif);font-weight:500;font-size:clamp(24px,2vw,27px);line-height:1.42;text-wrap:pretty}
+.np-body{font-size:18px;line-height:1.75;text-wrap:pretty}
+.np-sm{font-size:16px;line-height:1.7;text-wrap:pretty}
+.np-xs{font-size:14px;line-height:1.5}
+.np-label{font-size:15px;font-weight:700;letter-spacing:.01em;color:var(--color-text-muted)}
+.np-dark .np-label{color:var(--color-text-strong)}
+.np-ocean .np-label{color:var(--color-text-inverse)}
+.np-muted{color:var(--color-text-muted)}
+.np-dark .np-muted{color:var(--color-text-strong)}
+.np-ocean .np-muted{color:var(--color-text-inverse)}
+.np-link{font-weight:700;font-size:16px}
+.np-num{font-family:var(--serif);font-weight:500;font-size:48px;line-height:1;color:var(--color-primary-dark)}
+
+/* buttons: Muted Terracotta with a dark label (19px bold, 5.67:1); Deep Ocean with Ivory on hover and press (7.05:1) */
+a.np-btn,button.np-btn{display:inline-flex;align-items:center;justify-content:center;height:58px;padding:0 34px;border:0;border-radius:999px;background:var(--color-accent);color:var(--color-text-strong);font:700 19px/1 var(--sans);letter-spacing:.005em;text-decoration:none;cursor:pointer;box-sizing:border-box;transition:background-color .25s,color .25s}
+:is(a,button).np-btn:is(:hover,:active),.np-dark :is(a,button).np-btn:is(:hover,:active){background:var(--color-primary-dark);color:var(--color-text-inverse)}
+.np-ocean :is(a,button).np-btn:is(:hover,:active){background:var(--color-bg-primary);color:var(--color-primary-dark)}
+.np-dark :is(a,button).np-btn,.np-ocean :is(a,button).np-btn{color:var(--color-text-strong)}
+a.np-btn-sm,button.np-btn-sm{height:50px;padding:0 26px;font-size:19px}
+.np-pill{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:0 20px;border:1px solid var(--color-field);border-radius:999px;background:transparent;color:var(--color-text-primary);font:700 15px var(--sans);cursor:pointer}
+.np-pill[aria-pressed=true]{background:var(--color-primary-dark);border-color:var(--color-primary-dark);color:var(--color-text-inverse)}
+
+/* lists, rules, chips */
+.np-rules{list-style:none;padding:0}
+.np-rules>li{padding:20px 0;border-top:1px solid var(--color-rule)}
+.np-rules>li:last-child{border-bottom:1px solid var(--color-rule)}
+.np-dark .np-rules>li{border-color:var(--color-primary-dark)}
+.np-sand .np-rules>li{border-color:var(--color-rule-strong)}
+.np-ocean .np-rules>li{border-color:rgba(248,245,239,.24)}
+.np-line{border-top:1px solid var(--color-rule)}
+.np-dark .np-line{border-color:var(--color-primary-dark)}
+.np-sand .np-line{border-color:var(--color-rule-strong)}
+.np-ocean .np-line{border-color:rgba(248,245,239,.24)}
+.np-mark{display:block;width:36px;height:2px;background:var(--color-primary)}
+.np-dark .np-mark,.np-ocean .np-mark{background:var(--color-accent-secondary)}
+.np-chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.np-chips>li{padding:9px 18px;border:1px solid var(--color-rule);border-radius:999px;font-size:14px;font-weight:600}
+.np-dark .np-chips>li{border-color:var(--color-primary-dark)}
+.np-sand .np-chips>li{border-color:var(--color-rule-strong)}
+.np-ocean .np-chips>li{border-color:rgba(248,245,239,.34)}
+.np-photo{display:block;width:100%;object-fit:cover;border-radius:4px}
+.np-card{background:var(--color-bg-primary);border:1px solid var(--color-rule);border-radius:10px;box-sizing:border-box;color:var(--color-text-primary)}
+.np-sand .np-card{border-color:var(--color-rule-strong)}
+.np-ghost{border:2px dashed var(--color-field);border-radius:12px;box-sizing:border-box}
+.np-dark .np-ghost{border-color:var(--color-primary-dark)}
+
+/* page hero: photo with Julie's teal laid over it */
+.np-hero{position:relative;overflow:hidden}
+.np-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06)}
+.np-hero-tint{position:absolute;inset:0;background:var(--color-primary);mix-blend-mode:color;opacity:.7}
+.np-scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(59,154,160,.97) 0%,rgba(59,154,160,.92) 46%,rgba(59,154,160,.45) 74%,rgba(59,154,160,.2) 100%)}
+.np-hero-body{position:relative;padding-top:88px;padding-bottom:120px;display:flex;flex-direction:column;gap:28px}
+
+/* header: Ivory bar with the full-colour logo */
+.np-nav{display:flex;gap:32px;font-size:15px;font-weight:600;letter-spacing:.01em}
+.np-nav a{text-decoration:none;color:var(--color-text-primary)}
+.np-nav a:hover{color:var(--color-primary-dark)}
+.np-menu-btn{display:none;width:48px;height:48px;border:1px solid var(--color-field);border-radius:999px;background:transparent;color:var(--color-text-primary);align-items:center;justify-content:center;cursor:pointer}
+
+/* forms */
+.np-field{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:700}
+.np-input{height:52px;box-sizing:border-box;width:100%;border:1px solid var(--color-field);border-radius:10px;background:var(--color-bg-primary);color:var(--color-text-primary);padding:0 16px;font:400 17px var(--sans)}
+textarea.np-input{height:160px;padding:14px 16px;resize:vertical;line-height:1.6}
+.np-input-d{width:100%;min-width:0;box-sizing:border-box;height:44px;border:0;border-bottom:1px solid var(--color-text-strong);background:transparent;color:var(--color-text-strong);padding:0;font:400 17px var(--sans)}
+.np-input-d::placeholder{color:var(--color-text-strong)}
+.np-ocean .np-input-d{border-bottom-color:var(--color-text-inverse);color:var(--color-text-inverse)}
+.np-ocean .np-input-d::placeholder{color:var(--color-text-inverse)}
+.np-check{display:inline-flex;align-items:center;gap:10px;min-height:44px;box-sizing:border-box;padding:8px 16px;border:1px solid var(--color-field);border-radius:999px;background:var(--color-bg-primary);font-size:15px;font-weight:600;cursor:pointer}
+.np-check input{width:18px;height:18px;margin:0;accent-color:var(--color-primary-dark)}
+.np-check:has(input:checked){border-color:var(--color-primary-dark);box-shadow:inset 0 0 0 1px var(--color-primary-dark)}
+
+/* tables */
+.np-table-box{overflow-x:auto}
+.np-table{width:100%;min-width:760px;border-collapse:separate;border-spacing:0;overflow:clip;font-size:16px;line-height:1.55}
+.np-table th,.np-table td{padding:20px 28px 20px 0;text-align:left;vertical-align:top;border-top:1px solid var(--color-rule)}
+.np-table thead th{border-top:0;padding-bottom:18px;font-family:var(--serif);font-weight:600;font-size:26px;line-height:1.15;color:var(--color-primary-dark)}
+.np-table tbody th{font-size:14px;font-weight:700;color:var(--color-text-muted);padding-top:22px}
+.np-table tbody tr:last-child>*{border-bottom:1px solid var(--color-rule)}
+
+/* cards on Teal or Deep Ocean read as light surfaces: muted text, labels and rules go back to their light-ground colours */
+:is(.np-dark,.np-ocean) .np-card :is(.np-muted,.np-label){color:var(--color-text-muted)}
+:is(.np-dark,.np-ocean) .np-card .np-rules>li{border-color:var(--color-rule)}
+:is(.np-dark,.np-ocean) .np-card a:not(.np-btn){color:var(--color-text-primary)}
+
+/* 3D book: cover image on the front, coloured spine, page edges, soft ground shadow. Set --w --h --d --spine per book */
+.np-book{--w:150px;--h:226px;--d:26px;--spine:#6B6E9A;position:relative;width:var(--w);height:var(--h);perspective:1400px;flex:0 0 auto}
+.np-book::after{content:"";position:absolute;left:-4%;right:-14%;bottom:-16px;height:28px;background:radial-gradient(closest-side,rgba(22,41,42,.42),rgba(22,41,42,0));filter:blur(3px);z-index:-1}
+.np-book-3d{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(30deg) rotateX(3deg);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.np-book:hover .np-book-3d{transform:rotateY(14deg) rotateX(2deg)}
+.np-book-3d>*{position:absolute;box-sizing:border-box}
+.np-book-front{left:0;top:0;width:var(--w);height:var(--h);transform:translateZ(calc(var(--d) / 2));border-radius:1px 4px 4px 1px;overflow:hidden;background:var(--spine)}
+.np-book-front img{display:block;width:100%;height:100%;object-fit:cover}
+.np-book-front::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,41,42,.34) 0,rgba(248,245,239,.18) 2.2%,rgba(22,41,42,.08) 4.5%,rgba(22,41,42,0) 9%,rgba(248,245,239,.08) 60%,rgba(22,41,42,0) 100%)}
+.np-book-back{left:0;top:0;width:var(--w);height:var(--h);transform:rotateY(180deg) translateZ(calc(var(--d) / 2));background:var(--spine);border-radius:4px 1px 1px 4px}
+.np-book-spine{top:0;left:calc((var(--w) - var(--d)) / 2);width:var(--d);height:var(--h);transform:rotateY(-90deg) translateZ(calc(var(--w) / 2));background:linear-gradient(90deg,rgba(22,41,42,.35),rgba(22,41,42,0) 35%,rgba(248,245,239,.12) 55%,rgba(22,41,42,.3)),var(--spine)}
+.np-book-pages{top:3px;left:calc((var(--w) - var(--d)) / 2 + 1px);width:calc(var(--d) - 2px);height:calc(var(--h) - 6px);transform:rotateY(90deg) translateZ(calc(var(--w) / 2 - 3px));background:repeating-linear-gradient(90deg,#F8F5EF 0 1px,#E4DACB 1px 2px)}
+.np-book-top{left:1px;top:calc((var(--h) - var(--d)) / 2);width:calc(var(--w) - 5px);height:calc(var(--d) - 2px);transform:rotateX(90deg) translateZ(calc(var(--h) / 2 - 3px));background:repeating-linear-gradient(0deg,#F8F5EF 0 1px,#E4DACB 1px 2px)}
+.np-book-stage{position:relative;display:flex;align-items:flex-end;justify-content:center;background:var(--color-primary);border-radius:16px;overflow:hidden;isolation:isolate}
+.np-book-stage::before{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:var(--color-primary-dark);opacity:.16}
+
+@media (prefers-reduced-motion:reduce){.np-book-3d{transition:none}}
+
+@media (max-width:760px){
+.np-wrap{padding-left:22px;padding-right:22px}
+.np-sec{padding-top:80px;padding-bottom:80px}
+.np-hero-body{padding-top:48px;padding-bottom:72px}
+.np-nav,.np-head-cta,.np-hide-sm{display:none!important}
+.np-menu-btn{display:inline-flex}
+.np-scrim{background:linear-gradient(180deg,rgba(59,154,160,.9) 0%,rgba(59,154,160,.95) 45%,rgba(59,154,160,.98) 100%)}
+}
+/* phone menu, opened from the header's menu button */
+.np-mobile-menu{display:none}
+@media (max-width:760px){.np-mobile-menu{display:flex;flex-direction:column;gap:4px;padding-top:4px;padding-bottom:24px}
+.np-mobile-menu a:not(.np-btn){padding:12px 0;border-top:1px solid var(--color-rule);font-size:17px;font-weight:600;text-decoration:none}
+.np-mobile-menu a[aria-current=page]{text-decoration:underline;text-underline-offset:8px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
