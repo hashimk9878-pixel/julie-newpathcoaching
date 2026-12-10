@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
 import "@/styles/life-transitions.css";
+import { img } from "@/lib/assets";
 
 export default function LifeTransitions() {
   usePageTitle("Life Transitions Coaching | A New Path");
@@ -35,7 +36,7 @@ export default function LifeTransitions() {
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <section className="np-dark np-hero" aria-labelledby="page-title">
-        <img className="np-hero-img" src="/images/dune-path.jpg" alt="" style={{ objectPosition: "50% 72%" }} />
+        <img className="np-hero-img" src={img("dune-path.jpg")} alt="" style={{ objectPosition: "50% 72%" }} />
         <div className="np-hero-tint" aria-hidden="true" />
         <div className="np-scrim" aria-hidden="true" />
         <Header current="coaching" />
@@ -78,7 +79,7 @@ export default function LifeTransitions() {
             <figure className="lt-figure" style={{ flex: "1 1 400px", minWidth: "0", maxWidth: "500px", position: "relative", margin: "0 0 0 auto", padding: "30px 30px 150px 0", boxSizing: "border-box" }}>
               <div className="lt-sun" aria-hidden="true" />
               <div className="lt-outline" aria-hidden="true" />
-              <img className="lt-photo" src="/images/footprints.jpg" alt="A woman walking along the shoreline, her footprints in the sand" />
+              <img className="lt-photo" src={img("footprints.jpg")} alt="A woman walking along the shoreline, her footprints in the sand" />
               {" "}
               <svg ref={trailRef} className="lt-trail np-hide-sm" aria-hidden="true" viewBox="0 0 400 160" style={{ position: "absolute", left: "calc(76% - 400px)", bottom: "0", width: "400px", height: "160px", overflow: "visible", fill: "#3B9AA0" }}>
                 <g className="lt-foot" transform="translate(45.2 138.6) rotate(101.6) scale(1.78)" style={{ "--o": "0.3", "--t": "0.20s" } as CSSProperties}>
@@ -241,7 +242,7 @@ export default function LifeTransitions() {
       </main>
       <section aria-labelledby="cta-title" style={{ background: "#F8F5EF" }}>
         <div className="np-wrap np-sec" style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: "24px" }}>
-          <img src="/images/submark.png" alt="" style={{ width: "92px", height: "auto", display: "block" }} />
+          <img src={img("submark.png")} alt="" style={{ width: "92px", height: "auto", display: "block" }} />
           <h2 id="cta-title" className="np-h2" style={{ maxWidth: "14em" }}>Take the first step</h2>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             Start with a free, 30-minute discovery call. We'll talk about where you are and which package makes sense for you.

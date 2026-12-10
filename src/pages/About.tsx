@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { img } from "@/lib/assets";
 
 export default function About() {
   usePageTitle("About Julie Foster | A New Path");
@@ -22,7 +23,7 @@ export default function About() {
               <a href="#story" className="np-link">Read Julie's story</a>
             </div>
           </div>
-          <img className="np-photo" src="/images/julie-portrait.jpg" alt="Julie Foster smiling, arms folded, in a white sweater" style={{ flex: "0 1 440px", minWidth: "0", aspectRatio: "4 / 5", objectPosition: "50% 22%" }} />
+          <img className="np-photo" src={img("julie-portrait.jpg")} alt="Julie Foster smiling, arms folded, in a white sweater" style={{ flex: "0 1 440px", minWidth: "0", aspectRatio: "4 / 5", objectPosition: "50% 22%" }} />
         </div>
       </section>
       <main>
@@ -146,7 +147,7 @@ export default function About() {
           <div className="np-wrap np-sec" style={{ display: "flex", flexWrap: "wrap", gap: "48px 96px" }}>
             <div style={{ flex: "1 1 320px", display: "flex", flexDirection: "column", gap: "20px", alignItems: "flex-start" }}>
               <h2 id="media-title" className="np-h2">In the media</h2>
-              <img src="/images/boss-2026-seal.png" alt="Best of the South Shore 2026 seal" style={{ width: "112px", height: "112px", display: "block", marginTop: "12px" }} />
+              <img src={img("boss-2026-seal.png")} alt="Best of the South Shore 2026 seal" style={{ width: "112px", height: "112px", display: "block", marginTop: "12px" }} />
               <p className="np-sm np-muted" style={{ maxWidth: "22em" }}>A winner in South Shore Home, Life & Style's 2026 BOSS awards, voted on by readers.</p>
             </div>
             <ul className="np-rules" style={{ flex: "1.6 1 560px" }}>

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+import { img } from "@/lib/assets";
 
 export type NavKey = "home" | "about" | "coaching" | "groups" | "events" | "resources" | "blog" | "contact" | "none";
 
@@ -24,7 +25,7 @@ export default function Header({ current = "none" }: { current?: NavKey }) {
     <div style={{ background: "#F8F5EF", position: "relative", zIndex: 2, color: "#263D3E", borderBottom: "1px solid #DDD3C5" }}>
       <header className="np-wrap" style={{ paddingTop: "24px", paddingBottom: "24px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "24px" }}>
         <Link to="/" aria-label="A New Path Life and Grief Coaching, home" style={{ display: "flex", flex: "0 0 auto" }}>
-          <img src="/images/logo-horizontal.png" alt="A New Path Life & Grief Coaching" style={{ height: "44px", width: "auto", display: "block" }} />
+          <img src={img("logo-horizontal.png")} alt="A New Path Life & Grief Coaching" style={{ height: "44px", width: "auto", display: "block" }} />
         </Link>
         <nav className="np-nav" aria-label="Main">
           {LINKS.map((l) => (

@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { img } from "@/lib/assets";
 
 export default function GriefCoaching() {
   usePageTitle("Grief Coaching | A New Path");
@@ -10,7 +11,7 @@ export default function GriefCoaching() {
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <section className="np-dark np-hero" aria-labelledby="page-title">
-        <img className="np-hero-img" src="/images/path-forest.jpg" alt="" style={{ objectPosition: "50% 62%" }} />
+        <img className="np-hero-img" src={img("path-forest.jpg")} alt="" style={{ objectPosition: "50% 62%" }} />
         <div className="np-hero-tint" aria-hidden="true" />
         <div className="np-scrim" aria-hidden="true" />
         <Header current="coaching" />
@@ -67,7 +68,7 @@ export default function GriefCoaching() {
                     <div className="np-book-pages" />
                     <div className="np-book-top" />
                     <div className="np-book-front">
-                      <img src="/images/book-grief-recovery-handbook.jpg" alt="" />
+                      <img src={img("book-grief-recovery-handbook.jpg")} alt="" />
                     </div>
                   </div>
                 </div>
@@ -99,7 +100,7 @@ export default function GriefCoaching() {
                       <div className="np-book-pages" />
                       <div className="np-book-top" />
                       <div className="np-book-front">
-                        <img src="/images/book-grief-recovery-handbook.jpg" alt="" />
+                        <img src={img("book-grief-recovery-handbook.jpg")} alt="" />
                       </div>
                     </div>
                   </div>
@@ -130,7 +131,7 @@ export default function GriefCoaching() {
                       <div className="np-book-pages" />
                       <div className="np-book-top" />
                       <div className="np-book-front">
-                        <img src="/images/book-grief-recovery-handbook.jpg" alt="" />
+                        <img src={img("book-grief-recovery-handbook.jpg")} alt="" />
                       </div>
                     </div>
                   </div>
@@ -161,7 +162,7 @@ export default function GriefCoaching() {
                       <div className="np-book-pages" />
                       <div className="np-book-top" />
                       <div className="np-book-front">
-                        <img src="/images/book-when-children-grieve.jpg" alt="" />
+                        <img src={img("book-when-children-grieve.jpg")} alt="" />
                       </div>
                     </div>
                   </div>
@@ -192,7 +193,7 @@ export default function GriefCoaching() {
                       <div className="np-book-pages" />
                       <div className="np-book-top" />
                       <div className="np-book-front">
-                        <img src="/images/book-pet-loss.jpg" alt="" />
+                        <img src={img("book-pet-loss.jpg")} alt="" />
                       </div>
                     </div>
                   </div>
@@ -220,7 +221,7 @@ export default function GriefCoaching() {
       </main>
       <section className="np-dark" aria-labelledby="cta-title">
         <div className="np-wrap np-sec" style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: "24px" }}>
-          <img src="/images/submark-mist.png" alt="" style={{ width: "92px", height: "auto", display: "block" }} />
+          <img src={img("submark-mist.png")} alt="" style={{ width: "92px", height: "auto", display: "block" }} />
           <h2 id="cta-title" className="np-h2" style={{ maxWidth: "14em" }}>Don’t let grief hold you back any longer</h2>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>Schedule a free 30-minute discovery call to see if grief coaching is right for you.</p>
           <Link to="/book" className="np-btn" style={{ marginTop: "8px" }}>Schedule a free discovery call</Link>

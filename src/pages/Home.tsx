@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
 import "@/styles/home.css";
+import { img } from "@/lib/assets";
 
 export default function Home() {
   usePageTitle("A New Path | Life & Grief Coaching in Hanover, MA");
@@ -69,11 +70,11 @@ export default function Home() {
         </div>
         <div style={{ position: "relative" }}>
           <div className="hp-horizon">
-            <img src="/images/hero-boardwalk.jpg" alt="A weathered boardwalk through dune grass leading to the sea" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 74%", display: "block" }} />
+            <img src={img("hero-boardwalk.jpg")} alt="A weathered boardwalk through dune grass leading to the sea" style={{ position: "absolute", inset: "0", width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 74%", display: "block" }} />
           </div>
           <ul className="hp-trust" aria-label="Credentials">
             <li style={{ display: "flex", alignItems: "center", gap: "14px" }}>
-              <img src="/images/boss-2026-seal.png" alt="Best of the South Shore 2026 seal" style={{ width: "50px", height: "50px", display: "block", flex: "0 0 auto" }} />
+              <img src={img("boss-2026-seal.png")} alt="Best of the South Shore 2026 seal" style={{ width: "50px", height: "50px", display: "block", flex: "0 0 auto" }} />
               <span>
                 <strong style={{ display: "block", fontWeight: "800" }}>Best of the South Shore</strong>
                 <span className="hp-muted">2026 winner</span>
@@ -135,7 +136,7 @@ export default function Home() {
             </div>
             <figure style={{ flex: "0 1 460px", position: "relative", padding: "0 0 28px 28px", boxSizing: "border-box" }}>
               <div aria-hidden="true" style={{ position: "absolute", left: "0", bottom: "0", width: "calc(100% - 28px)", height: "calc(100% - 28px)", borderRadius: "999px 999px 24px 24px", background: "#3B9AA0" }} />
-              <img src="/images/julie-portrait.jpg" alt="Julie Foster smiling, arms folded, in a white sweater" style={{ position: "relative", width: "100%", aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "50% 24%", borderRadius: "999px 999px 24px 24px", display: "block" }} />
+              <img src={img("julie-portrait.jpg")} alt="Julie Foster smiling, arms folded, in a white sweater" style={{ position: "relative", width: "100%", aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "50% 24%", borderRadius: "999px 999px 24px 24px", display: "block" }} />
             </figure>
           </div>
         </section>
@@ -208,7 +209,7 @@ export default function Home() {
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(320px, 100%), 1fr))", gap: "56px 40px" }}>
               <article style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
-                <img src="/images/stones-path-begins.jpg" alt="Black stones by the sea painted with the words: the path begins" style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "50% 70%", borderRadius: "22px", display: "block", marginBottom: "10px" }} />
+                <img src={img("stones-path-begins.jpg")} alt="Black stones by the sea painted with the words: the path begins" style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "50% 70%", borderRadius: "22px", display: "block", marginBottom: "10px" }} />
                 <h3 className="hp-serif" style={{ fontSize: "36px", lineHeight: "1.1", color: "#235B60" }}>Life transitions coaching</h3>
                 <p className="hp-muted" style={{ fontSize: "16px", lineHeight: "1.7", textWrap: "pretty" }}>
                   For job loss, retirement, divorce, an empty nest and the other changes that leave you unsure what comes next. Think of me as your accountability partner as you set new goals and build the habits to reach them.
@@ -226,7 +227,7 @@ export default function Home() {
                 <Link to="/life-transitions-coaching" className="hp-link" style={{ alignSelf: "flex-start" }}>Explore life transitions coaching</Link>
               </article>
               <article style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
-                <img src="/images/path-forest.jpg" alt="A winding wooden boardwalk through a green forest beside water" style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "50% 60%", borderRadius: "22px", display: "block", marginBottom: "10px" }} />
+                <img src={img("path-forest.jpg")} alt="A winding wooden boardwalk through a green forest beside water" style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "50% 60%", borderRadius: "22px", display: "block", marginBottom: "10px" }} />
                 <h3 className="hp-serif" style={{ fontSize: "36px", lineHeight: "1.1", color: "#235B60" }}>Grief coaching</h3>
                 <p className="hp-muted" style={{ fontSize: "16px", lineHeight: "1.7", textWrap: "pretty" }}>
                   Built on the Grief Recovery Method, an evidence-based, step-by-step program with a clear start and end. Individual and small-group programs, plus support for helping children with loss and for pet loss.
@@ -244,7 +245,7 @@ export default function Home() {
                 <Link to="/grief-coaching" className="hp-link" style={{ alignSelf: "flex-start" }}>Explore grief coaching</Link>
               </article>
               <article style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
-                <img src="/images/stones-sunset.jpg" alt="Smooth stones stacked on a pebble beach at sunset" style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "50% 45%", borderRadius: "22px", display: "block", marginBottom: "10px" }} />
+                <img src={img("stones-sunset.jpg")} alt="Smooth stones stacked on a pebble beach at sunset" style={{ width: "100%", aspectRatio: "4 / 5", objectFit: "cover", objectPosition: "50% 45%", borderRadius: "22px", display: "block", marginBottom: "10px" }} />
                 <h3 className="hp-serif" style={{ fontSize: "36px", lineHeight: "1.1", color: "#235B60" }}>Groups & organizations</h3>
                 <p className="hp-muted" style={{ fontSize: "16px", lineHeight: "1.7", textWrap: "pretty" }}>
                   Professionally facilitated groups for senior communities, recovery programs, hospice organizations and workplaces, designed around the needs of the people you serve.
@@ -316,7 +317,7 @@ export default function Home() {
         </section>
         <section aria-label="Julie's promise" style={{ background: "#F8F5EF" }}>
           <figure className="hp-wrap" style={{ paddingTop: "136px", paddingBottom: "136px", display: "flex", flexDirection: "column", alignItems: "center", gap: "30px", textAlign: "center", maxWidth: "1080px" }}>
-            <img src="/images/submark.png" alt="" style={{ width: "132px", height: "auto", display: "block" }} />
+            <img src={img("submark.png")} alt="" style={{ width: "132px", height: "auto", display: "block" }} />
             <blockquote className="hp-serif" style={{ color: "#235B60", fontStyle: "italic", fontSize: "clamp(36px, 4.2vw, 60px)", lineHeight: "1.14", textWrap: "balance" }}>
               "Even after profound loss, a new path forward is possible."
             </blockquote>
@@ -331,7 +332,7 @@ export default function Home() {
             <div style={{ display: "flex", flexWrap: "wrap", gap: "32px 80px", alignItems: "center", justifyContent: "space-between" }}>
               <h2 id="media-title" className="hp-h2">In the media</h2>
               <div style={{ display: "flex", alignItems: "center", gap: "22px", maxWidth: "470px" }}>
-                <img src="/images/boss-2026-seal.png" alt="Best of the South Shore 2026 seal" style={{ width: "96px", height: "96px", display: "block", flex: "0 0 auto" }} />
+                <img src={img("boss-2026-seal.png")} alt="Best of the South Shore 2026 seal" style={{ width: "96px", height: "96px", display: "block", flex: "0 0 auto" }} />
                 <p style={{ fontSize: "16px", lineHeight: "1.6" }}>
                   <strong className="hp-serif" style={{ color: "#235B60", display: "block", fontSize: "26px", fontWeight: "600", lineHeight: "1.2" }}>
                     Best of the South Shore, 2026

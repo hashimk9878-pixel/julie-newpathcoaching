@@ -60,6 +60,8 @@ src/
     ScrollToTop.tsx       new pages start at the top (or at a #section)
   data/
     posts.ts              blog posts and topics
+  lib/
+    assets.ts             img(): image URLs that respect the base path
   hooks/
     usePageTitle.ts       sets the browser tab title per page
   pages/                  one file per page
@@ -119,6 +121,16 @@ Lovable can't import an existing GitHub repository directly. Connecting a Lovabl
 2. In the project, connect GitHub. Lovable creates a new repository for it.
 3. Clone that new repository, replace its contents with the files from this repository, then commit and push to its default branch.
 4. Lovable picks up the push, and from then on Lovable and GitHub stay in sync.
+
+## Preview on GitHub Pages
+
+The workflow in `.github/workflows/deploy-pages.yml` builds the site and publishes it to GitHub Pages on every push to `main`. It can also be run by hand from the Actions tab.
+
+One-time setup: in the repository go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**. The site is then at:
+
+**https://hashimk9878-pixel.github.io/julie-newpathcoaching/**
+
+The workflow builds for that sub-folder (`BASE_PATH=/<repo-name>/`). Image paths go through `img()` in `src/lib/assets.ts` and the router uses the same base, so the site works in a sub-folder or at the root of a domain.
 
 ## Hosting elsewhere
 

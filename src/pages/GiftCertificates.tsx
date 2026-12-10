@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { img } from "@/lib/assets";
 
 export default function GiftCertificates() {
   usePageTitle("Gift Certificates | A New Path");
@@ -32,7 +33,7 @@ export default function GiftCertificates() {
                 {" "}
                 <span className="np-sm" style={{ color: "#4F6162" }}>One hour of grief or life transitions coaching</span>
               </div>
-              <img src="/images/submark.png" alt="" style={{ width: "84px", height: "auto", display: "block" }} />
+              <img src={img("submark.png")} alt="" style={{ width: "84px", height: "auto", display: "block" }} />
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: "14px", fontSize: "14px", fontWeight: "700", color: "#4F6162" }}>
               <span style={{ borderBottom: "1px solid #DDD3C5", paddingBottom: "8px" }}>To</span>
@@ -69,7 +70,7 @@ export default function GiftCertificates() {
       </main>
       <section className="np-dark" aria-labelledby="cta-title">
         <div className="np-wrap np-sec" style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: "24px" }}>
-          <img src="/images/submark-mist.png" alt="" style={{ width: "92px", height: "auto", display: "block" }} />
+          <img src={img("submark-mist.png")} alt="" style={{ width: "92px", height: "auto", display: "block" }} />
           <h2 id="cta-title" className="np-h2" style={{ maxWidth: "14em" }}>Comfort, understanding and guidance</h2>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>When you're not sure what to say, a gift of support says it for you.</p>
           <a href="#buy" className="np-btn" style={{ marginTop: "8px" }}>Buy a gift certificate</a>

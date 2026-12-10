@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { img } from "@/lib/assets";
 
 export default function Groups() {
   usePageTitle("Groups & Organizations | A New Path");
@@ -10,7 +11,7 @@ export default function Groups() {
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <section className="np-dark np-hero" aria-labelledby="page-title">
-        <img className="np-hero-img" src="/images/stones-sunset.jpg" alt="" style={{ objectPosition: "50% 40%" }} />
+        <img className="np-hero-img" src={img("stones-sunset.jpg")} alt="" style={{ objectPosition: "50% 40%" }} />
         <div className="np-hero-tint" aria-hidden="true" />
         <div className="np-scrim" aria-hidden="true" />
         <Header current="groups" />

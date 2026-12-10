@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { img } from "@/lib/assets";
 
 export default function Footer() {
   return (
@@ -30,7 +31,7 @@ export default function Footer() {
         </div>
         <div className="np-line" style={{ display: "flex", flexWrap: "wrap", gap: "48px 72px", padding: "72px 0 64px" }}>
           <div style={{ flex: "1.6 1 360px", display: "flex", gap: "32px", alignItems: "flex-start" }}>
-            <img src="/images/submark-mist.png" alt="A New Path Life & Grief Coaching" style={{ width: "104px", height: "auto", display: "block", flex: "0 0 auto" }} />
+            <img src={img("submark-mist.png")} alt="A New Path Life & Grief Coaching" style={{ width: "104px", height: "auto", display: "block", flex: "0 0 auto" }} />
             <p className="np-sm np-muted" style={{ fontSize: "15px", maxWidth: "24em" }}>
               Julie Foster offers compassionate grief and life transition coaching, guiding people through challenging life changes with evidence-based strategies and personalized support, in person on the South Shore of Massachusetts and online.
             </p>

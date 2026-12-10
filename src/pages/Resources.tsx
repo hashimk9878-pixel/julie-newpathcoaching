@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { img } from "@/lib/assets";
 
 export default function Resources() {
   usePageTitle("Resources for Healing | A New Path");
@@ -112,42 +113,42 @@ export default function Resources() {
             </div>
             <ul className="np-grid" style={{ "--min": "160px", "--gap": "40px 32px", listStyle: "none", padding: "0" } as CSSProperties}>
               <li style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
-                <img src="/images/book-its-ok.jpg" alt="Cover of It’s OK That You’re Not OK" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
+                <img src={img("book-its-ok.jpg")} alt="Cover of It’s OK That You’re Not OK" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
                 {" "}
                 <span className="np-h4" style={{ fontSize: "22px" }}>It’s OK That You’re Not OK</span>
                 {" "}
                 <span className="np-xs np-muted">Megan Devine</span>
               </li>
               <li style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
-                <img src="/images/book-not-crazy.jpg" alt="Cover of You’re Not Crazy, You’re Grieving" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
+                <img src={img("book-not-crazy.jpg")} alt="Cover of You’re Not Crazy, You’re Grieving" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
                 {" "}
                 <span className="np-h4" style={{ fontSize: "22px" }}>You’re Not Crazy, You’re Grieving</span>
                 {" "}
                 <span className="np-xs np-muted">Alan D. Wolfelt, Ph.D.</span>
               </li>
               <li style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
-                <img src="/images/book-bearing.jpg" alt="Cover of Bearing the Unbearable" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
+                <img src={img("book-bearing.jpg")} alt="Cover of Bearing the Unbearable" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
                 {" "}
                 <span className="np-h4" style={{ fontSize: "22px" }}>Bearing the Unbearable</span>
                 {" "}
                 <span className="np-xs np-muted">Joanne Cacciatore, Ph.D.</span>
               </li>
               <li style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
-                <img src="/images/book-bough.jpg" alt="Cover of When the Bough Breaks" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
+                <img src={img("book-bough.jpg")} alt="Cover of When the Bough Breaks" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
                 {" "}
                 <span className="np-h4" style={{ fontSize: "22px" }}>When the Bough Breaks</span>
                 {" "}
                 <span className="np-xs np-muted">Judith R. Bernstein, Ph.D.</span>
               </li>
               <li style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
-                <img src="/images/book-parents-heart.jpg" alt="Cover of Healing a Parent’s Grieving Heart" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
+                <img src={img("book-parents-heart.jpg")} alt="Cover of Healing a Parent’s Grieving Heart" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
                 {" "}
                 <span className="np-h4" style={{ fontSize: "22px" }}>Healing a Parent’s Grieving Heart</span>
                 {" "}
                 <span className="np-xs np-muted">Alan D. Wolfelt, Ph.D.</span>
               </li>
               <li style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
-                <img src="/images/book-shattered.jpg" alt="Cover of Shattered: Surviving the Loss of a Child" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
+                <img src={img("book-shattered.jpg")} alt="Cover of Shattered: Surviving the Loss of a Child" style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover", display: "block", borderRadius: "2px" }} />
                 {" "}
                 <span className="np-h4" style={{ fontSize: "22px" }}>Shattered: Surviving the Loss of a Child</span>
                 {" "}
@@ -159,7 +160,7 @@ export default function Resources() {
       </main>
       <section aria-labelledby="cta-title" style={{ background: "#F8F5EF" }}>
         <div className="np-wrap np-sec" style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: "24px" }}>
-          <img src="/images/submark.png" alt="" style={{ width: "92px", height: "auto", display: "block" }} />
+          <img src={img("submark.png")} alt="" style={{ width: "92px", height: "auto", display: "block" }} />
           <h2 id="cta-title" className="np-h2" style={{ maxWidth: "14em" }}>Looking for one-on-one support?</h2>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>If you'd like a guide through your grief, start with a free 30-minute discovery call.</p>
           <Link to="/book" className="np-btn np-btn-ink" style={{ marginTop: "8px" }}>Book a free discovery call</Link>

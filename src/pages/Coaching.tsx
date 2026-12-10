@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { img } from "@/lib/assets";
 
 export default function Coaching() {
   usePageTitle("Coaching | A New Path");
@@ -10,7 +11,7 @@ export default function Coaching() {
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <section className="np-dark np-hero" aria-labelledby="page-title">
-        <img className="np-hero-img" src="/images/stones-path-begins.jpg" alt="" style={{ objectPosition: "50% 60%" }} />
+        <img className="np-hero-img" src={img("stones-path-begins.jpg")} alt="" style={{ objectPosition: "50% 60%" }} />
         <div className="np-hero-tint" aria-hidden="true" />
         <div className="np-scrim" aria-hidden="true" />
         <Header current="coaching" />
@@ -87,7 +88,7 @@ export default function Coaching() {
             <h2 id="paths-title" className="np-h2">Explore each path</h2>
             <div className="np-grid" style={{ "--min": "300px", "--gap": "48px 40px" } as CSSProperties}>
               <Link to="/life-transitions-coaching" style={{ display: "flex", flexDirection: "column", gap: "18px", textDecoration: "none" }}>
-                <img className="np-photo" src="/images/dune-path.jpg" alt="A sandy path through dune grass under a blue sky" style={{ aspectRatio: "4 / 3", objectPosition: "50% 70%" }} />
+                <img className="np-photo" src={img("dune-path.jpg")} alt="A sandy path through dune grass under a blue sky" style={{ aspectRatio: "4 / 3", objectPosition: "50% 70%" }} />
                 {" "}
                 <span className="np-h4" style={{ fontSize: "30px" }}>Life transitions coaching</span>
                 {" "}
@@ -97,7 +98,7 @@ export default function Coaching() {
               </Link>
               {" "}
               <Link to="/grief-coaching" style={{ display: "flex", flexDirection: "column", gap: "18px", textDecoration: "none" }}>
-                <img className="np-photo" src="/images/path-forest.jpg" alt="A winding wooden boardwalk through a green forest beside water" style={{ aspectRatio: "4 / 3", objectPosition: "50% 62%" }} />
+                <img className="np-photo" src={img("path-forest.jpg")} alt="A winding wooden boardwalk through a green forest beside water" style={{ aspectRatio: "4 / 3", objectPosition: "50% 62%" }} />
                 {" "}
                 <span className="np-h4" style={{ fontSize: "30px" }}>Grief coaching</span>
                 {" "}
@@ -107,7 +108,7 @@ export default function Coaching() {
               </Link>
               {" "}
               <Link to="/groups" style={{ display: "flex", flexDirection: "column", gap: "18px", textDecoration: "none" }}>
-                <img className="np-photo" src="/images/stones-sunset.jpg" alt="Smooth stones stacked on a pebble beach at sunset" style={{ aspectRatio: "4 / 3", objectPosition: "50% 42%" }} />
+                <img className="np-photo" src={img("stones-sunset.jpg")} alt="Smooth stones stacked on a pebble beach at sunset" style={{ aspectRatio: "4 / 3", objectPosition: "50% 42%" }} />
                 {" "}
                 <span className="np-h4" style={{ fontSize: "30px" }}>Groups & organizations</span>
                 {" "}
@@ -121,7 +122,7 @@ export default function Coaching() {
       </main>
       <section aria-labelledby="cta-title" style={{ background: "#F8F5EF" }}>
         <div className="np-wrap np-sec" style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: "24px" }}>
-          <img src="/images/submark.png" alt="" style={{ width: "92px", height: "auto", display: "block" }} />
+          <img src={img("submark.png")} alt="" style={{ width: "92px", height: "auto", display: "block" }} />
           <h2 id="cta-title" className="np-h2" style={{ maxWidth: "14em" }}>Not sure where to start?</h2>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             That's what the discovery call is for. In 30 minutes we'll talk about where you are and which path makes sense.

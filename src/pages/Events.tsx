@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { img } from "@/lib/assets";
 
 export default function Events() {
   usePageTitle("Workshops & Events | A New Path");
@@ -73,7 +74,7 @@ export default function Events() {
       </main>
       <section className="np-dark" aria-labelledby="cta-title">
         <div className="np-wrap np-sec" style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: "24px" }}>
-          <img src="/images/submark-mist.png" alt="" style={{ width: "92px", height: "auto", display: "block" }} />
+          <img src={img("submark-mist.png")} alt="" style={{ width: "92px", height: "auto", display: "block" }} />
           <h2 id="cta-title" className="np-h2" style={{ maxWidth: "14em" }}>Bring a workshop to your organization</h2>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             Grief education, bereavement support and staff trainings for senior communities, hospice organizations, recovery programs and workplaces.
