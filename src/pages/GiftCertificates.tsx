@@ -3,10 +3,12 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 import { img } from "@/lib/assets";
 
 export default function GiftCertificates() {
   usePageTitle("Gift Certificates | A New Path");
+  useHeroMotion();
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
@@ -14,6 +16,7 @@ export default function GiftCertificates() {
         <Header current="none" />
         <div className="np-wrap" style={{ position: "relative", paddingTop: "64px", paddingBottom: "120px", display: "flex", flexWrap: "wrap", gap: "64px 96px", alignItems: "center" }}>
           <div style={{ flex: "1 1 480px", display: "flex", flexDirection: "column", gap: "28px" }}>
+            <p className="np-eyebrow">Gift certificates</p>
             <h1 id="page-title" className="np-hero-t">Give the gift of support</h1>
             <p className="np-body np-muted" style={{ maxWidth: "30em" }}>
               A gift certificate for one hour of personalized grief or life transitions coaching, for someone going through one of life’s most difficult seasons.

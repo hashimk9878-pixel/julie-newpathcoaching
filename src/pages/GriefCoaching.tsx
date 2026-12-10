@@ -3,10 +3,12 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 import { img } from "@/lib/assets";
 
 export default function GriefCoaching() {
   usePageTitle("Grief Coaching | A New Path");
+  useHeroMotion();
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
@@ -16,6 +18,7 @@ export default function GriefCoaching() {
         <div className="np-scrim" aria-hidden="true" />
         <Header current="coaching" />
         <div className="np-wrap np-hero-body">
+          <p className="np-eyebrow">Grief coaching</p>
           <h1 id="page-title" className="np-hero-t" style={{ maxWidth: "12em" }}>Compassionate care for life’s hardest losses</h1>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             Grief can feel overwhelming, confusing or lonely. Guided by proven methods and deep empathy, grief coaching helps you regain your sense of stability, rebuild hope and discover strength as you move forward.

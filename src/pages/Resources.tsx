@@ -3,15 +3,17 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 import { img } from "@/lib/assets";
 
 export default function Resources() {
   usePageTitle("Resources for Healing | A New Path");
+  useHeroMotion();
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <section className="np-dark np-hero" aria-labelledby="page-title">
-        <svg className="np-hide-sm" aria-hidden="true" viewBox="0 0 200 374" style={{ position: "absolute", right: "160px", top: "99px", width: "200px", height: "calc(100% - 99px)", display: "block", overflow: "visible" }}>
+        <svg className="np-hide-sm np-hero-deco" aria-hidden="true" viewBox="0 0 200 374" style={{ position: "absolute", right: "160px", top: "99px", width: "200px", height: "calc(100% - 99px)", display: "block", overflow: "visible" }}>
           <defs>
             <linearGradient id="dg-res" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0" stopColor="#F8F5EF" />
@@ -25,6 +27,7 @@ export default function Resources() {
         </svg>
         <Header current="resources" />
         <div className="np-wrap np-hero-body">
+          <p className="np-eyebrow">Support beyond sessions</p>
           <h1 id="page-title" className="np-hero-t" style={{ maxWidth: "13em" }}>Grief support resources</h1>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             Support organizations, communities and books to help you through grief, wherever you are on your path.

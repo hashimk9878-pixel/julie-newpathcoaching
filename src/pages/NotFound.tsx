@@ -2,14 +2,16 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 
 export default function NotFound() {
   usePageTitle("Page Not Found | A New Path");
+  useHeroMotion();
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <section className="np-dark np-hero" aria-labelledby="page-title" style={{ minHeight: "760px", display: "flex", flexDirection: "column" }}>
-        <svg className="np-hide-sm" aria-hidden="true" viewBox="0 0 620 320" style={{ position: "absolute", right: "60px", bottom: "150px", width: "620px", height: "auto", display: "block", overflow: "visible" }}>
+        <svg className="np-hide-sm np-hero-deco" aria-hidden="true" viewBox="0 0 620 320" style={{ position: "absolute", right: "60px", bottom: "150px", width: "620px", height: "auto", display: "block", overflow: "visible" }}>
           <defs>
             <linearGradient id="dg-nf" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0" stopColor="#F8F5EF" />
@@ -25,7 +27,7 @@ export default function NotFound() {
         </svg>
         <Header current="none" />
         <div className="np-wrap np-hero-body" style={{ flex: "1", justifyContent: "center" }}>
-          <p className="np-label">Page not found</p>
+          <p className="np-eyebrow">Page not found</p>
           <h1 id="page-title" className="np-hero-t" style={{ maxWidth: "12em" }}>This path doesn’t lead anywhere, but there are others.</h1>
           <p className="np-body np-muted" style={{ maxWidth: "32em" }}>The page you’re looking for may have moved or no longer exists.</p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "28px", alignItems: "center", paddingTop: "8px" }}>

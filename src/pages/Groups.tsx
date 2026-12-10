@@ -3,10 +3,12 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 import { img } from "@/lib/assets";
 
 export default function Groups() {
   usePageTitle("Groups & Organizations | A New Path");
+  useHeroMotion();
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
@@ -16,6 +18,7 @@ export default function Groups() {
         <div className="np-scrim" aria-hidden="true" />
         <Header current="groups" />
         <div className="np-wrap np-hero-body">
+          <p className="np-eyebrow">For groups &amp; organizations</p>
           <h1 id="page-title" className="np-hero-t" style={{ maxWidth: "11em" }}>Group support & facilitation</h1>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             Professionally facilitated groups for community organizations, senior communities, recovery programs, hospice organizations, workplaces and other organizations seeking meaningful support for the people they serve.

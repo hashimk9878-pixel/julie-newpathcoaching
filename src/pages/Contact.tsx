@@ -3,14 +3,16 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 
 export default function Contact() {
   usePageTitle("Contact | A New Path");
+  useHeroMotion();
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <section className="np-dark np-hero" aria-labelledby="page-title">
-        <svg className="np-hide-sm" aria-hidden="true" viewBox="0 0 640 320" style={{ position: "absolute", right: "0", bottom: "40px", width: "640px", height: "auto", display: "block", overflow: "visible" }}>
+        <svg className="np-hide-sm np-hero-deco" aria-hidden="true" viewBox="0 0 640 320" style={{ position: "absolute", right: "0", bottom: "40px", width: "640px", height: "auto", display: "block", overflow: "visible" }}>
           <defs>
             <linearGradient id="dg-contact" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0" stopColor="#F8F5EF" />
@@ -26,6 +28,7 @@ export default function Contact() {
         </svg>
         <Header current="contact" />
         <div className="np-wrap np-hero-body">
+          <p className="np-eyebrow">Contact</p>
           <h1 id="page-title" className="np-hero-t" style={{ maxWidth: "13em" }}>Get in touch</h1>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             Have a question about coaching, groups or workshops? Send a message and Julie will get back to you.

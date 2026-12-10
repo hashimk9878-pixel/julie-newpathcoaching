@@ -4,11 +4,13 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 import "@/styles/life-transitions.css";
 import { img } from "@/lib/assets";
 
 export default function LifeTransitions() {
   usePageTitle("Life Transitions Coaching | A New Path");
+  useHeroMotion();
   const trailRef = useRef<SVGSVGElement>(null);
 
   // Footprints walk into the photo one step at a time when they scroll into view.
@@ -41,6 +43,7 @@ export default function LifeTransitions() {
         <div className="np-scrim" aria-hidden="true" />
         <Header current="coaching" />
         <div className="np-wrap np-hero-body">
+          <p className="np-eyebrow">Life transitions coaching</p>
           <h1 id="page-title" className="np-hero-t" style={{ maxWidth: "12em" }}>Life transitions are hard. Let’s build resilience together.</h1>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             Whether you're navigating a career change, a relationship ending, an empty nest, retirement or a move, you don't have to figure it all out alone.

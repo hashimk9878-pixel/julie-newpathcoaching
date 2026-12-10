@@ -1,15 +1,18 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 
 export default function PrivacyPolicy() {
   usePageTitle("Privacy Policy | A New Path");
+  useHeroMotion();
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <section className="np-dark np-hero" aria-labelledby="page-title">
         <Header current="none" />
         <div className="np-wrap np-hero-body">
+          <p className="np-eyebrow">Legal</p>
           <h1 id="page-title" className="np-hero-t" style={{ maxWidth: "13em" }}>Privacy policy</h1>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>Last updated December 18, 2024</p>
         </div>

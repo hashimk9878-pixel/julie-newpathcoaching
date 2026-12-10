@@ -2,15 +2,17 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 import { img } from "@/lib/assets";
 
 export default function Events() {
   usePageTitle("Workshops & Events | A New Path");
+  useHeroMotion();
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <section className="np-dark np-hero" aria-labelledby="page-title">
-        <svg className="np-hide-sm" aria-hidden="true" viewBox="0 0 640 150" style={{ position: "absolute", right: "0", bottom: "70px", width: "640px", height: "auto", display: "block", overflow: "visible" }}>
+        <svg className="np-hide-sm np-hero-deco" aria-hidden="true" viewBox="0 0 640 150" style={{ position: "absolute", right: "0", bottom: "70px", width: "640px", height: "auto", display: "block", overflow: "visible" }}>
           <defs>
             <linearGradient id="dg-events" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0" stopColor="#F8F5EF" />
@@ -24,6 +26,7 @@ export default function Events() {
         </svg>
         <Header current="events" />
         <div className="np-wrap np-hero-body">
+          <p className="np-eyebrow">Learn and connect</p>
           <h1 id="page-title" className="np-hero-t" style={{ maxWidth: "13em" }}>Workshops & events</h1>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             Supportive, interactive workshops on grief and life transitions, online and in communities across the South Shore.

@@ -3,10 +3,12 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 import { img } from "@/lib/assets";
 
 export default function Coaching() {
   usePageTitle("Coaching | A New Path");
+  useHeroMotion();
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
@@ -16,6 +18,7 @@ export default function Coaching() {
         <div className="np-scrim" aria-hidden="true" />
         <Header current="coaching" />
         <div className="np-wrap np-hero-body">
+          <p className="np-eyebrow">Ways to work together</p>
           <h1 id="page-title" className="np-hero-t" style={{ maxWidth: "13.5em" }}>Coaching for grief, loss & life’s transitions</h1>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             Life's most profound challenges can feel overwhelming, but you don't have to face them alone. Choose the path that fits where you are, or book a free call and we'll find it together.

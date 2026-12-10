@@ -5,11 +5,13 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 import "@/styles/home.css";
 import { img } from "@/lib/assets";
 
 export default function Home() {
   usePageTitle("A New Path | Life & Grief Coaching in Hanover, MA");
+  useHeroMotion();
   const sectionRef = useRef<HTMLElement>(null);
   const pathRef = useRef<SVGPathElement>(null);
   const stonesRef = useRef<HTMLDivElement>(null);
@@ -52,7 +54,7 @@ export default function Home() {
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <Header current="home" />
-      <section aria-labelledby="hero-title" style={{ background: "#F8F5EF", position: "relative", zIndex: "1" }}>
+      <section data-hero aria-labelledby="hero-title" style={{ background: "#F8F5EF", position: "relative", zIndex: "1" }}>
         <div className="hp-wrap hp-hero-grid" style={{ paddingTop: "88px", paddingBottom: "72px" }}>
           <h1 id="hero-title" className="hp-serif" style={{ color: "#235B60", fontSize: "clamp(46px, 5.6vw, 82px)", lineHeight: "1.02", letterSpacing: "-0.015em", textWrap: "balance" }}>
             Helping you navigate grief, loss & life transitions, one step at a time.

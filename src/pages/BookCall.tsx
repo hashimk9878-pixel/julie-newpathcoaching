@@ -2,14 +2,16 @@ import type { CSSProperties } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 
 export default function BookCall() {
   usePageTitle("Book a Discovery Call | A New Path");
+  useHeroMotion();
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <section className="np-dark np-hero" aria-labelledby="page-title">
-        <svg className="np-hide-sm" aria-hidden="true" viewBox="0 0 560 300" style={{ position: "absolute", right: "70px", bottom: "54px", width: "560px", height: "auto", display: "block", overflow: "visible" }}>
+        <svg className="np-hide-sm np-hero-deco" aria-hidden="true" viewBox="0 0 560 300" style={{ position: "absolute", right: "70px", bottom: "54px", width: "560px", height: "auto", display: "block", overflow: "visible" }}>
           <defs>
             <linearGradient id="dg-book" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0" stopColor="#F8F5EF" />
@@ -23,6 +25,7 @@ export default function BookCall() {
         </svg>
         <Header current="none" />
         <div className="np-wrap np-hero-body">
+          <p className="np-eyebrow">Free 30-minute call</p>
           <h1 id="page-title" className="np-hero-t" style={{ maxWidth: "13em" }}>Book a free discovery call</h1>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             A complimentary 30-minute virtual session to get acquainted and see if grief or life transitions coaching is a good match for you.

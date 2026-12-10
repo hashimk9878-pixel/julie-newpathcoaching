@@ -94,6 +94,7 @@ Tailwind's base reset (preflight) is switched off in `tailwind.config.ts`, so th
 
 ### Motion
 
+- **Every page hero** (`src/hooks/useHeroMotion.ts`): the words rise in one after another, photo heroes ease out of a slow zoom, the path drawings draw themselves while the stepping stones pop in and then drift gently, and side pictures slide in. Plays once on page load.
 - **Home, One step at a time:** a dotted path draws itself and the three stepping stones appear in turn, once, when the section scrolls into view (GSAP ScrollTrigger).
 - **Life Transitions:** illustrated footprints walk up into the beach photo, one step at a time, when they scroll into view.
 - **Grief Coaching:** 3D books (CSS) that turn slightly on hover.

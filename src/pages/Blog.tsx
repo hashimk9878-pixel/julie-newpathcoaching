@@ -5,16 +5,18 @@ import { posts, TOPICS, type Topic } from "@/data/posts";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 
 export default function Blog() {
   usePageTitle("Blog | A New Path");
+  useHeroMotion();
   const [topic, setTopic] = useState<Topic>("all");
   const visible = posts.filter((p) => topic === "all" || p.topic === topic);
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
       <section className="np-dark np-hero" aria-labelledby="page-title">
-        <svg className="np-hide-sm" aria-hidden="true" viewBox="0 0 600 400" style={{ position: "absolute", right: "40px", bottom: "26px", width: "600px", height: "auto", display: "block", overflow: "visible" }}>
+        <svg className="np-hide-sm np-hero-deco" aria-hidden="true" viewBox="0 0 600 400" style={{ position: "absolute", right: "40px", bottom: "26px", width: "600px", height: "auto", display: "block", overflow: "visible" }}>
           <defs>
             <linearGradient id="dg-blog" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0" stopColor="#F8F5EF" />
@@ -30,6 +32,7 @@ export default function Blog() {
         </svg>
         <Header current="blog" />
         <div className="np-wrap np-hero-body">
+          <p className="np-eyebrow">The blog</p>
           <h1 id="page-title" className="np-hero-t" style={{ maxWidth: "12em" }}>Notes on grief & new beginnings</h1>
           <p className="np-body np-muted" style={{ maxWidth: "34em" }}>
             Reflections, practical tools and resources from Julie Foster for navigating grief, loss and life’s transitions.

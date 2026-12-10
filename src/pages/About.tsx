@@ -3,10 +3,12 @@ import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { usePageTitle } from "@/hooks/usePageTitle";
+import { useHeroMotion } from "@/hooks/useHeroMotion";
 import { img } from "@/lib/assets";
 
 export default function About() {
   usePageTitle("About Julie Foster | A New Path");
+  useHeroMotion();
 
   return (
     <div style={{ minWidth: "320px", overflowX: "hidden" }}>
@@ -14,6 +16,7 @@ export default function About() {
         <Header current="about" />
         <div className="np-wrap" style={{ position: "relative", paddingTop: "64px", paddingBottom: "120px", display: "flex", flexWrap: "wrap", gap: "56px 96px", alignItems: "center" }}>
           <div style={{ flex: "1 1 520px", display: "flex", flexDirection: "column", gap: "28px" }}>
+            <p className="np-eyebrow">About Julie</p>
             <h1 id="page-title" className="np-hero-t">Meet Julie Foster</h1>
             <p className="np-lead" style={{ maxWidth: "24em" }}>
               Founder of A New Path Life & Grief Coaching, helping individuals, groups and organizations navigate grief, loss and life's most challenging transitions with compassion, education and hope.
@@ -23,7 +26,10 @@ export default function About() {
               <a href="#story" className="np-link">Read Julie's story</a>
             </div>
           </div>
-          <img className="np-photo" src={img("julie-portrait.jpg")} alt="Julie Foster smiling, arms folded, in a white sweater" style={{ flex: "0 1 440px", minWidth: "0", aspectRatio: "4 / 5", objectPosition: "50% 22%" }} />
+          <figure className="np-arch" style={{ flex: "0 1 440px", minWidth: "0" }}>
+            <div className="np-arch-shape" aria-hidden="true" />
+            <img className="np-arch-img" src={img("julie-portrait.jpg")} alt="Julie Foster smiling, arms folded, in a white sweater" style={{ objectPosition: "50% 22%" }} />
+          </figure>
         </div>
       </section>
       <main>
